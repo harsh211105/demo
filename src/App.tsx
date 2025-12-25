@@ -29,7 +29,7 @@ import LoginPage from "./pages/Login";
 import { ToastContainer } from "react-toastify";
 // For now, these are placeholder components.
 // You will replace them with your actual Dashboard.tsx, Crops.tsx code later.
-// --- The Layout Component (Sidebar + Navbar) ---
+
 const DashboardLayout = () => {
   const [isSidebarOpen, setSidebarOpen] = useState(true);
   const navigate = useNavigate();
